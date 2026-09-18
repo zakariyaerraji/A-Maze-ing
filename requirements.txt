@@ -1,0 +1,4 @@
+poetry
+flake8
+mypy
+build
