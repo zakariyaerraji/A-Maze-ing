@@ -1,6 +1,3 @@
-*This project has been created as part of the 42 curriculum by zer-raji, houijjan.*
-
-
 ## Description
 
 A terminal maze generator and solver in Python. The program reads a configuration file, generates a random maze, displays it in color, and writes the maze + solution to an output file.
@@ -107,15 +104,6 @@ for row in maze.grid:
 ```
 
 Parameters: `width`, `height`, `entry`, `exit_`, `perfect`, `seed`
-
----
-
-## Team
-
-- **houijjan**: Parser, DFS maze generation
-- **zer-raji**: BFS solver, maze generator, display, output file, packaging
-
-We split the work early and coded in parallel. Main challenge was getting the "42" pattern to stay solid while keeping the rest of the maze connected.
 
 ---
 
